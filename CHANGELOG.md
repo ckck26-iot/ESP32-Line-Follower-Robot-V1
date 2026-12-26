@@ -8,4 +8,6 @@
 
 - Uploaded four original Robot V1 photographs and linked them in the README gallery.
 
-Firmware, reports, original experiment data and video are pending upload. No formal release has been published.
+- Added hand-soldered board documentation, image slots and preliminary PlatformIO build/operation instructions.
+
+Board photographs, firmware, reports, original experiment data and video are pending upload. No formal release has been published.

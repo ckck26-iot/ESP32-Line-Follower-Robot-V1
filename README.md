@@ -36,6 +36,19 @@ Robot V1 là mô hình xe tự hành dò line, tránh vật cản và nhập là
 | Power | 3S 18650 battery, two buck regulator branches |
 | Chassis | Two-tier aluminum chassis, two driven wheels and rear caster |
 
+## Hardware design & fabrication / Thiết kế và chế tạo phần cứng
+
+Robot V1 uses two hand-soldered perfboard assemblies to integrate the power and control electronics.
+
+Robot V1 sử dụng hai bo đục lỗ được hàn thủ công để tích hợp khối nguồn và khối điều khiển, thay vì chỉ kết nối các module bằng dây rời.
+
+| Power board / Bo nguồn | ESP32 control board / Bo điều khiển |
+| --- | --- |
+| <img src="hardware/boards/power_board.png" alt="Power board — photo pending upload" width="300"> | <img src="hardware/boards/esp32_control_board.png" alt="ESP32 control board — photo pending upload" width="300"> |
+| LM2596 buck module, filter capacitors, switch, indicator LED and screw terminals. | ESP32 DevKit V1, buzzer, passive components and peripheral connectors. |
+
+[Board documentation / Chi tiết hai bo mạch](hardware/boards/README.md) · [BOM](hardware/BOM.md) · [Measurements](hardware/MEASUREMENTS.md)
+
 ## Measured specifications / Thông số thực tế
 
 | Parameter | Value |
@@ -76,6 +89,18 @@ Two configurations are planned for publication in this repository:
 
 Development environment: C/C++, Arduino framework and PlatformIO.
 
+### Build and operation / Biên dịch và vận hành
+
+The following instructions apply after the original PlatformIO projects have been uploaded.
+
+1. Open the appropriate firmware project folder in VS Code with PlatformIO.
+2. Review the pin mapping, board configuration and local Wi-Fi settings before uploading.
+3. Build using `pio run` and upload using `pio run -t upload` from the corresponding project directory.
+4. Verify sensors and motor direction with the wheels safely lifted before testing on the track.
+5. Use the PD test configuration for controlled experiments and the full mission configuration for obstacle avoidance and finish-line demonstrations.
+
+Firmware and the actual configuration files are pending upload.
+
 ## Experimental results / Kết quả thực nghiệm
 
 Three 1 m straight-line runs were recorded:
@@ -102,7 +127,7 @@ The original photographs are available in [media/images](media/images/). The tec
 | --- | --- |
 | [firmware/PD_Test](firmware/PD_Test/) | Original PlatformIO PD test project |
 | [firmware/Full_Mission](firmware/Full_Mission/) | Original full mission project |
-| [hardware](hardware/) | BOM, measured specifications, wiring and pin mapping |
+| [hardware](hardware/) | BOM, measured specifications, hand-soldered boards, wiring and pin mapping |
 | [docs](docs/) | Technical report and presentation |
 | [media/images](media/images/) | Original robot photos and development history |
 | [media/diagrams](media/diagrams/) | Technical diagrams and future project banner |
