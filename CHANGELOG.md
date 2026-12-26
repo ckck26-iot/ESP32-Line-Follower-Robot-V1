@@ -12,4 +12,6 @@
 
 - Confirmed both original board photographs are present and linked in the README.
 
+- Added the AI-assisted project banner and linked it at the top of the main README.
+
 Firmware, reports, original experiment data and video are pending upload. No formal release has been published.

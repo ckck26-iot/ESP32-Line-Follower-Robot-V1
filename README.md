@@ -1,5 +1,11 @@
 # ESP32 Line Follower Robot V1
 
+<p align="center">
+  <img src="media/diagrams/robot_v1_banner.png" alt="Robot V1 project banner — ESP32 autonomous line follower" width="100%">
+</p>
+
+*Project banner: AI-assisted illustration based on the actual prototype. Original photographs and measured specifications are provided below.*
+
 **Autonomous line following · PD control · Obstacle avoidance · T-junction merging · Real-time telemetry**
 
 Robot V1 is an educational embedded systems and mobile robotics project developed at Cao Thang Technical College (CKC), Vietnam.
@@ -130,7 +136,7 @@ The original photographs are available in [media/images](media/images/). The tec
 | [hardware](hardware/) | BOM, measured specifications, hand-soldered boards, wiring and pin mapping |
 | [docs](docs/) | Technical report and presentation |
 | [media/images](media/images/) | Original robot photos and development history |
-| [media/diagrams](media/diagrams/) | Technical diagrams and future project banner |
+| [media/diagrams](media/diagrams/) | Technical diagrams and project banner |
 | [media/demo](media/demo/) | Final mission demonstration |
 | [experiments](experiments/) | Original CSV logs and plots |
 | [tools](tools/) | Original recording and analysis scripts |

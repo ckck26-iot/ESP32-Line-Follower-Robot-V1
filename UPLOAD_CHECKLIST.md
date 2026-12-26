@@ -11,7 +11,7 @@ The repository is private during preparation. A checked item means it is present
 - [x] Upload the two original board photographs to hardware/boards
 - [x] Verify both board image paths exist and are linked in the main README
 - [ ] Visually confirm the board images render in the browser
-- [ ] Add project banner to media/diagrams
+- [x] Add project banner to media/diagrams and link it in the main README
 - [ ] Review and upload both original firmware projects (including their actual platformio.ini)
 - [ ] Verify pin mapping from the original source files
 - [ ] Upload verified wiring diagrams
