@@ -1,0 +1,24 @@
+# PlatformIO build and local IDE state
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+.idea/
+# Local credentials: never commit real secrets
+.env
+.env.*
+!.env.example
+secrets.h
+credentials.h
+wifi_config.local.h
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+# OS and Office temporary files
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.swp
+# Keep experiment CSV files and official documentation tracked.
