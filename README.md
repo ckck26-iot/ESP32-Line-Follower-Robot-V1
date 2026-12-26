@@ -90,6 +90,28 @@ TEST03 uses a nominal control period of 10 ms (100 Hz). Comparisons with 50 Hz a
 
 The technical report, presentation, original robot photographs, wiring diagrams, demo video, firmware and experimental CSV logs will be added after review.
 
+## Repository layout / Cấu trúc dự án
+
+| Folder | Contents |
+| --- | --- |
+| [firmware/PD_Test](firmware/PD_Test/) | Original PlatformIO PD test project |
+| [firmware/Full_Mission](firmware/Full_Mission/) | Original full mission project |
+| [hardware](hardware/) | BOM, measured specifications, wiring and pin mapping |
+| [docs](docs/) | Technical report and presentation |
+| [media/images](media/images/) | Original robot photos and development history |
+| [media/diagrams](media/diagrams/) | Technical diagrams and future project banner |
+| [media/demo](media/demo/) | Final mission demonstration |
+| [experiments](experiments/) | Original CSV logs and plots |
+| [tools](tools/) | Original recording and analysis scripts |
+
+See [UPLOAD_CHECKLIST.md](UPLOAD_CHECKLIST.md) for the asset inventory and publication checklist.
+
+## Hardware development / Quá trình phát triển
+
+The early V1 prototype used the older chassis configuration and an LCD display. The final V1 uses the ESP32 configuration, two TT drive motors, five HW-511 line sensors, and an OLED display. Keep photos of the early prototype separate from the final build.
+
+The original photographs are being prepared for upload; see the [photo inventory](media/images/README.md).
+
 ## Project status
 
 Physical prototype and technical documentation completed. Repository assets are being organized. No license has been selected yet.

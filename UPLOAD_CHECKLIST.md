@@ -1,0 +1,21 @@
+# Robot V1 publication checklist
+
+The repository is private during preparation. A checked item means it is present in the repository, not merely available on the local computer.
+
+- [x] Main README and folder structure
+- [x] PlatformIO .gitignore
+- [x] Preliminary BOM and measured specifications
+- [x] Photo inventory and naming convention
+- [ ] Upload original V1 photographs to media/images
+- [ ] Add project banner to media/diagrams
+- [ ] Review and upload both original firmware projects (including their actual platformio.ini)
+- [ ] Verify pin mapping from the original source files
+- [ ] Upload verified wiring diagrams
+- [ ] Upload final user-edited report DOCX and PDF, and final presentation PPTX
+- [ ] Upload and identify original TEST01, TEST02, TEST03 CSV logs
+- [ ] Upload original logging script and Teleplot plots
+- [ ] Upload final demo video
+- [ ] Check credentials, personal information, and permission to publish assets
+- [ ] Choose code license and public visibility if desired
+
+Do not treat hypothetical 50 Hz or 200 Hz calculations as measured test results. Do not commit passwords or access tokens. Do not upload .pio build output.
