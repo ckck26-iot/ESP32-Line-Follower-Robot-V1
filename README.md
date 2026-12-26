@@ -1,2 +1,95 @@
-# ESP32-Line-Follower-Robot-V1
-ESP32 autonomous line-following robot with PD control, obstacle avoidance, T-junction merging, FreeRTOS, Teleplot and CSV data analysis
+# ESP32 Line Follower Robot V1
+
+**Autonomous line following · PD control · Obstacle avoidance · T-junction merging · Real-time telemetry**
+
+Robot V1 is an educational embedded systems and mobile robotics project developed at Cao Thang Technical College (CKC), Vietnam.
+
+Robot V1 là mô hình xe tự hành dò line, tránh vật cản và nhập làn chữ T, kết hợp điều khiển nhúng với thu thập và phân tích dữ liệu thực nghiệm.
+
+## Features / Chức năng
+
+- Five HW-511 digital reflectance sensors for line detection.
+- PD steering control with a nominal 100 Hz sampling rate in TEST03.
+- HC-SR04 ultrasonic sensing with an SG90 scanning servo.
+- Finite state machine (FSM) for obstacle avoidance, line recovery and finish-line detection.
+- `needMerge` state flag to distinguish T-junction merging from the finish line.
+- OLED status display, buzzer and Wi-Fi telemetry.
+- Teleplot visualization and CSV logging for offline analysis.
+
+## Hardware / Phần cứng
+
+| Component | Configuration |
+| --- | --- |
+| Microcontroller | ESP32 DevKit V1 |
+| Line sensors | 5 × HW-511 (TCRT5000-based) |
+| Distance sensor | HC-SR04 |
+| Servo | SG90 |
+| Motor driver | L298N dual H-bridge |
+| Drive motors | 2 × TT geared DC motors |
+| Display | SSD1306 I2C OLED |
+| Power | 3S 18650 battery, two buck regulator branches |
+| Chassis | Two-tier aluminum chassis, two driven wheels and rear caster |
+
+## Measured specifications / Thông số thực tế
+
+| Parameter | Value |
+| --- | ---: |
+| Total mass | 812 g |
+| Three battery cells | 135 g |
+| Wheel diameter | 65.6 mm |
+| Drive wheel center spacing | 126.7 mm |
+| Overall length × width × height | 283.9 × 151.6 × 106.1 mm |
+| Line sensor height | 6.5 mm |
+| Black line width | 32.8 mm |
+| Battery voltage | 12.3 V |
+| Logic supply buck output | 5.011 V |
+| Motor supply buck output | 8.11 V |
+| ESP32 3.3 V rail | 3.28 V |
+| Sensor HIGH / LOW | 3.205 V / 0.145 V |
+
+## System architecture / Kiến trúc hệ thống
+
+```mermaid
+flowchart TD
+    A["5 × HW-511"] --> C["ESP32: PD + FSM"]
+    B["HC-SR04"] --> C
+    C --> D["L298N"]
+    D --> E["Left TT motor"]
+    D --> F["Right TT motor"]
+    C --> G["SG90 / OLED / Buzzer"]
+    C --> H["Wi-Fi telemetry"]
+    H --> I["Teleplot / CSV logger"]
+```
+
+## Firmware / Phần mềm nhúng
+
+Two configurations are planned for publication in this repository:
+
+- **PD test:** line following without obstacle avoidance or finish-line stopping, for controlled experiments.
+- **Full mission:** line following, obstacle avoidance, T-junction merging and finish-line stopping.
+
+Development environment: C/C++, Arduino framework and PlatformIO.
+
+## Experimental results / Kết quả thực nghiệm
+
+Three 1 m straight-line runs were recorded:
+
+| Run | Time | Average speed |
+| --- | ---: | ---: |
+| 1 | 2.11 s | 0.474 m/s |
+| 2 | 2.31 s | 0.433 m/s |
+| 3 | 2.36 s | 0.424 m/s |
+
+Aggregate speed: 3 m / 6.78 s ≈ **0.4425 m/s**.
+
+Estimated wheel speed assuming no slip: approximately 129 RPM. This is a calculated value, not an encoder measurement.
+
+TEST03 uses a nominal control period of 10 ms (100 Hz). Comparisons with 50 Hz and 200 Hz are theoretical until additional experiments are conducted.
+
+## Documentation and media / Tài liệu và minh họa
+
+The technical report, presentation, original robot photographs, wiring diagrams, demo video, firmware and experimental CSV logs will be added after review.
+
+## Project status
+
+Physical prototype and technical documentation completed. Repository assets are being organized. No license has been selected yet.
