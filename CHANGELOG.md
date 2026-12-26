@@ -16,4 +16,7 @@
 
 - Uploaded both original firmware projects, Wi-Fi configuration examples and source-derived GPIO mapping.
 
-Reports, original experiment data and video are pending upload. No formal release has been published.
+- Added selected engineering evidence inventory, HW-511 troubleshooting notes and reported TEST03 timing summary. Extracted images await binary upload.
+- Full original report and presentation will remain offline; no change to repository visibility or license.
+
+Original experiment data and video are pending upload. No formal release has been published.

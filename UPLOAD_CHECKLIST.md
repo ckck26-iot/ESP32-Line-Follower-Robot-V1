@@ -17,8 +17,10 @@ The repository is private during preparation. A checked item means it is present
 - [ ] Rebuild and test cloned firmware if required
 - [x] Extract matching pin mapping from both original source files
 - [ ] Verify pin mapping against physical wiring
-- [ ] Upload verified wiring diagrams
-- [ ] Upload final user-edited report DOCX and PDF, and final presentation PPTX
+- [ ] Verify physical wiring before publishing a construction-ready schematic
+- [x] Extract and organize 20 selected figures from final report and slides
+- [ ] Upload selected figure files and verify display
+- [ ] Prepare optional portfolio summary PDF (full DOCX/PPTX retained offline by author)
 - [ ] Upload and identify original TEST01, TEST02, TEST03 CSV logs
 - [ ] Upload original logging script and Teleplot plots
 - [ ] Upload final demo video

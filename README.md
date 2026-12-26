@@ -125,7 +125,18 @@ TEST03 uses a nominal control period of 10 ms (100 Hz). Comparisons with 50 Hz a
 
 ## Documentation and media / Tài liệu và minh họa
 
-The original photographs are available in [media/images](media/images/). Both firmware projects are available. The technical report, presentation, wiring diagrams, demo video and experimental CSV logs are pending upload and review.
+The original photographs are available in [media/images](media/images/). Both firmware projects are available. Selected technical figures are being prepared; the full report and presentation remain offline. Verified wiring, original CSV logs and demo video remain pending.
+
+## Engineering evidence / Minh chứng kỹ thuật
+
+- [Technical diagrams and control architecture](media/diagrams/)
+- [Test tracks](experiments/tracks/)
+- [Experimental evidence and TEST03 timing](experiments/)
+- [Hardware fabrication and HW-511 logic-level troubleshooting](hardware/boards/)
+- [Final mission demo evidence](media/demo/)
+- [Selected documentation policy](docs/)
+
+Selected figures were extracted from the final report and presentation. Original full DOCX/PPTX remain private and are not uploaded. The selected binary image files are prepared for upload; see the individual inventories for filenames. Functional diagrams are not verified electrical schematics.
 
 ## Repository layout / Cấu trúc dự án
 
@@ -134,7 +145,7 @@ The original photographs are available in [media/images](media/images/). Both fi
 | [firmware/PD_Test](firmware/PD_Test/) | Original PlatformIO PD test project |
 | [firmware/Full_Mission](firmware/Full_Mission/) | Original full mission project |
 | [hardware](hardware/) | BOM, measured specifications, hand-soldered boards, wiring and pin mapping |
-| [docs](docs/) | Technical report and presentation |
+| [docs](docs/) | Selected engineering documentation; full report and presentation retained offline |
 | [media/images](media/images/) | Original robot photos and development history |
 | [media/diagrams](media/diagrams/) | Technical diagrams and project banner |
 | [media/demo](media/demo/) | Final mission demonstration |

@@ -18,3 +18,19 @@ The ESP32 DevKit V1 is mounted on perfboard with a buzzer, passive components an
 
 Both boards were hand-soldered. The photographs document integration and construction; they are not a substitute for an electrical schematic or electrical safety verification.
 
+
+## 3. Line sensor array / Cụm 5 mắt HW-511
+
+Prepared photo: `line_sensor_array.png` (report Fig. 8, pending upload).
+
+### Logic-level troubleshooting
+
+The project report (Table 9) records the following before/after measurements:
+
+| Measurement | Before | After |
+| --- | ---: | ---: |
+| Logic supply | 3.308 V | 3.28 V |
+| LOW | 0.0826 V | 0.145 V |
+| HIGH | 1.707 V | 3.205 V |
+
+Five 10 kΩ pull-ups to 3.3 V were added. With the reported 3.28 V ESP32 supply and threshold assumptions (0.75 VDD and 0.25 VDD), the after-change static HIGH and LOW margins are 0.745 V and 0.675 V, respectively. This is static meter evidence, not oscilloscope timing or noise immunity validation. Verify the module output topology and supply before reproducing the modification.
