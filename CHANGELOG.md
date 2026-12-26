@@ -21,4 +21,6 @@
 
 - Confirmed all 20 selected figures and the author-uploaded demo_xe_v1.mp4; added README galleries and video link.
 
-Original experiment CSV logs and logging script remain pending. Video playback/content and browser rendering have not been independently checked. No formal release has been published.
+- Recovered and uploaded the historical and TEST03 CSV files and two original legacy Python loggers; verified TEST03 row count, missing IDs and dt_us statistics. CSV text line endings normalized, data rows preserved.
+
+TEST01/TEST02 raw CSV and a verified current-format logger remain pending. Video playback/content and browser rendering have not been independently checked. No formal release has been published.

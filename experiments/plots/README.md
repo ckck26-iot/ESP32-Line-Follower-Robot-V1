@@ -14,7 +14,7 @@ Selected Teleplot screenshots and report-derived analysis figures. Label theoret
 | [test03_seven_channels.png](test03_seven_channels.png) | Report Fig. 26 | TEST03 window 41.5–44.5 s |
 | [teleplot_live.jpg](teleplot_live.jpg) | Presentation slide 16 | Live monitoring screenshot, historical capture |
 
-These are extracted figures, not newly calculated plots; original CSV and plotting scripts remain pending.
+These are extracted figures, not newly calculated plots; the historical and TEST03 CSV files are now available; original TEST01/TEST02 CSV and plotting scripts remain pending.
 
 ## Plot gallery
 

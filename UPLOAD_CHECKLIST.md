@@ -23,9 +23,12 @@ The repository is private during preparation. A checked item means it is present
 - [x] Link selected figures in README galleries
 - [ ] Visually confirm images render in the browser
 - [ ] Prepare optional portfolio summary PDF (full DOCX/PPTX retained offline by author)
-- [ ] Upload and identify original TEST01, TEST02, TEST03 CSV logs
+- [x] Upload recovered historical CSV (6,311 records)
+- [x] Upload recovered TEST03 CSV (18,644 records) and verify timing statistics
+- [ ] Recover original TEST01 and TEST02 CSV files
 - [x] Upload selected Teleplot and experimental figures
-- [ ] Upload original logging script
+- [x] Upload two original legacy Python loggers
+- [ ] Recover and verify current 18-column logger
 - [x] Upload author-provided demo video (demo_xe_v1.mp4)
 - [ ] Verify video playback and identify whether it is the report's final mission video
 - [ ] Check credentials, personal information, and permission to publish assets

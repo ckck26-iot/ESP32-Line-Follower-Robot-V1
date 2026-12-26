@@ -125,7 +125,7 @@ TEST03 uses a nominal control period of 10 ms (100 Hz). Comparisons with 50 Hz a
 
 ## Documentation and media / Tài liệu và minh họa
 
-The original photographs are available in [media/images](media/images/). Both firmware projects are available. All 20 selected technical figures and one user-uploaded demonstration MP4 are available; the full report and presentation remain offline. Original CSV logs, logger and physical wiring verification remain pending.
+The original photographs are available in [media/images](media/images/). Both firmware projects are available. All 20 selected technical figures and one user-uploaded demonstration MP4 are available; the full report and presentation remain offline. The historical and TEST03 CSV logs and two original legacy Python loggers are available. TEST01/TEST02 CSV files, a verified current-format logger and physical wiring verification remain pending.
 
 ## Engineering evidence / Minh chứng kỹ thuật
 
@@ -160,7 +160,18 @@ Selected figures were extracted from the final report and presentation. Original
 
 <p align="center"><img src="experiments/plots/test03_seven_channels.png" alt="TEST03 seven-channel experiment plot" width="800"></p>
 
-Reported results: 18,644 received records; 53 missing IDs (0.2835% of the expected ID range); nominal control period 10 ms. These extracted plots have not been recalculated from raw CSV in this update. [All plots and data limitations](experiments/plots/).
+Verified from the recovered TEST03 CSV: 18,644 received records; 53 missing IDs (0.2835% of expected IDs); mean dt_us approximately 10,000 us. The extracted plots themselves have not been regenerated. [All plots and data limitations](experiments/plots/).
+
+### Reproducible data / Dữ liệu thực nghiệm gốc
+
+| Dataset | Records | Source |
+| --- | ---: | --- |
+| Historical log | 6,311 | [CSV (15 columns)](experiments/historical/log_chay_xe.csv) |
+| TEST01 | 12,535 (report only) | Original CSV not yet recovered |
+| TEST02 | 18,990 (report only) | Original CSV not yet recovered |
+| TEST03 | 18,644 | [CSV (18 columns)](experiments/TEST03/log_20261217_215608.csv) |
+
+[Python logging tools and compatibility notes](tools/). The recovered scripts use a legacy 15-column format, not the current firmware's 18-column protocol.
 
 ### Video demonstration / Video thực tế
 
