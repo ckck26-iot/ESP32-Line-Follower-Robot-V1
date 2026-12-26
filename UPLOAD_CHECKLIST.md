@@ -6,7 +6,8 @@ The repository is private during preparation. A checked item means it is present
 - [x] PlatformIO .gitignore
 - [x] Preliminary BOM and measured specifications
 - [x] Photo inventory and naming convention
-- [ ] Upload original V1 photographs to media/images
+- [x] Upload original V1 photographs to media/images
+- [x] Display actual robot photographs in the main README
 - [ ] Add project banner to media/diagrams
 - [ ] Review and upload both original firmware projects (including their actual platformio.ini)
 - [ ] Verify pin mapping from the original source files

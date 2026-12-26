@@ -6,6 +6,12 @@ Robot V1 is an educational embedded systems and mobile robotics project develope
 
 Robot V1 là mô hình xe tự hành dò line, tránh vật cản và nhập làn chữ T, kết hợp điều khiển nhúng với thu thập và phân tích dữ liệu thực nghiệm.
 
+<p align="center">
+  <img src="media/images/robot_v1_side_view.webp" alt="Robot V1 — actual side view of the two-tier chassis" width="850">
+</p>
+
+<p align="center"><em>Robot V1 — actual prototype / Mô hình thực tế</em></p>
+
 ## Features / Chức năng
 
 - Five HW-511 digital reflectance sensors for line detection.
@@ -88,7 +94,7 @@ TEST03 uses a nominal control period of 10 ms (100 Hz). Comparisons with 50 Hz a
 
 ## Documentation and media / Tài liệu và minh họa
 
-The technical report, presentation, original robot photographs, wiring diagrams, demo video, firmware and experimental CSV logs will be added after review.
+The original photographs are available in [media/images](media/images/). The technical report, presentation, wiring diagrams, demo video, firmware and experimental CSV logs are pending upload and review.
 
 ## Repository layout / Cấu trúc dự án
 
@@ -110,7 +116,18 @@ See [UPLOAD_CHECKLIST.md](UPLOAD_CHECKLIST.md) for the asset inventory and publi
 
 The early V1 prototype used the older chassis configuration and an LCD display. The final V1 uses the ESP32 configuration, two TT drive motors, five HW-511 line sensors, and an OLED display. Keep photos of the early prototype separate from the final build.
 
-The original photographs are being prepared for upload; see the [photo inventory](media/images/README.md).
+| Final V1 — front view | Final V1 — low-light view |
+| --- | --- |
+| <img src="media/images/robot_v1_front_view.webp" alt="Front view with ultrasonic sensor and OLED" width="300"> | <img src="media/images/robot_v1_dark_demo.webp" alt="Robot operating in low light" width="300"> |
+
+<details>
+<summary>Early prototype / Phiên bản V1 cũ (LCD)</summary>
+
+<img src="media/images/robot_v1_early_prototype.webp" alt="Earlier V1 prototype with LCD" width="350">
+
+</details>
+
+[View the original photographs / Xem ảnh gốc](media/images/).
 
 ## Project status
 
