@@ -1,8 +1,10 @@
 # Test tracks / Hai sa bàn
 
-Two original track photographs extracted from presentation slide 14, prepared for upload:
+Extracted from presentation slide 14.
 
-- `closed_loop.jpg`: PD tuning / TEST03, closed track, no finish-line logic or automatic avoidance.
-- `full_mission.jpg`: route with obstacle, branch and finish markings, Full Mission firmware.
+| Closed-loop PD test | Full Mission track |
+| --- | --- |
+| <img src="closed_loop.jpg" width="350" alt="Closed-loop track"> | <img src="full_mission.jpg" width="350" alt="Obstacle and finish track"> |
+| PD tuning, no finish-line stop or automatic avoidance | Obstacle, branch and finish markings |
 
-Photographs document track layout; they are not scale drawings or evidence that every trial succeeded. Binary files pending upload.
+Photos document track layout, not scale drawings or evidence every trial succeeded.

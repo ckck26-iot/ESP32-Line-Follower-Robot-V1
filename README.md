@@ -125,7 +125,7 @@ TEST03 uses a nominal control period of 10 ms (100 Hz). Comparisons with 50 Hz a
 
 ## Documentation and media / Tài liệu và minh họa
 
-The original photographs are available in [media/images](media/images/). Both firmware projects are available. Selected technical figures are being prepared; the full report and presentation remain offline. Verified wiring, original CSV logs and demo video remain pending.
+The original photographs are available in [media/images](media/images/). Both firmware projects are available. All 20 selected technical figures and one user-uploaded demonstration MP4 are available; the full report and presentation remain offline. Original CSV logs, logger and physical wiring verification remain pending.
 
 ## Engineering evidence / Minh chứng kỹ thuật
 
@@ -136,7 +136,39 @@ The original photographs are available in [media/images](media/images/). Both fi
 - [Final mission demo evidence](media/demo/)
 - [Selected documentation policy](docs/)
 
-Selected figures were extracted from the final report and presentation. Original full DOCX/PPTX remain private and are not uploaded. The selected binary image files are prepared for upload; see the individual inventories for filenames. Functional diagrams are not verified electrical schematics.
+Selected figures were extracted from the final report and presentation. Original full DOCX/PPTX remain private and are not uploaded. All selected image paths were confirmed in the repository. See the individual galleries for the remaining figures. Functional diagrams are not verified electrical schematics.
+
+### System and control / Hệ thống và điều khiển
+
+<p align="center"><img src="media/diagrams/system_architecture.png" alt="Robot V1 functional architecture" width="800"></p>
+
+<p align="center"><img src="media/diagrams/dual_core_telemetry.png" alt="Dual-core control and telemetry architecture" width="800"></p>
+
+<p align="center"><img src="media/diagrams/pd_control_loop.png" alt="PD line-feedback control loop" width="800"></p>
+
+[View all nine technical diagrams](media/diagrams/)
+
+### Test tracks / Hai sa bàn
+
+| PD test – closed loop | Full Mission – obstacle and finish |
+| --- | --- |
+| <img src="experiments/tracks/closed_loop.jpg" width="330" alt="Closed-loop test track"> | <img src="experiments/tracks/full_mission.jpg" width="330" alt="Full mission test track"> |
+
+### TEST03 evidence / Kết quả TEST03
+
+<p align="center"><img src="experiments/plots/test03_dt_histogram.png" alt="TEST03 received sampling interval histogram" width="800"></p>
+
+<p align="center"><img src="experiments/plots/test03_seven_channels.png" alt="TEST03 seven-channel experiment plot" width="800"></p>
+
+Reported results: 18,644 received records; 53 missing IDs (0.2835% of the expected ID range); nominal control period 10 ms. These extracted plots have not been recalculated from raw CSV in this update. [All plots and data limitations](experiments/plots/).
+
+### Video demonstration / Video thực tế
+
+[Watch Robot V1 – demo_xe_v1.mp4](media/demo/demo_xe_v1.mp4)
+
+[![Final mission frame montage extracted from the report](media/demo/final_demo_frames.jpg)](media/demo/)
+
+The MP4 is a separate author-uploaded running demonstration. The frame montage comes from the final report; correspondence between the two has not been verified. See [demo details](media/demo/).
 
 ## Repository layout / Cấu trúc dự án
 

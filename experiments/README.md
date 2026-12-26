@@ -33,4 +33,4 @@ The historical run used earlier controller settings. Its 2,294 DO_LINE records a
 | Mean dt_us | Approximately 10,000 us |
 | Standard deviation | 0.894 us |
 
-The received intervals are close to nominal 100 Hz. Missing IDs cannot be uniquely attributed to UDP, ring-buffer overwrite or receiver behavior. TEST01–03 are historical run identifiers, not a measured 50/100/200 Hz comparison. Do not treat reacquisition events as mission failures or infer actual motor speed from PWM. See [selected plot inventory](plots/) and [test tracks](tracks/).
+The received intervals are close to nominal 100 Hz. Missing IDs cannot be uniquely attributed to UDP, ring-buffer overwrite or receiver behavior. TEST01–03 are historical run identifiers, not a measured 50/100/200 Hz comparison. Do not treat reacquisition events as mission failures or infer actual motor speed from PWM. See the [uploaded plot gallery](plots/) and [test tracks](tracks/).

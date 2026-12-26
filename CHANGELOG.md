@@ -16,7 +16,9 @@
 
 - Uploaded both original firmware projects, Wi-Fi configuration examples and source-derived GPIO mapping.
 
-- Added selected engineering evidence inventory, HW-511 troubleshooting notes and reported TEST03 timing summary. Extracted images await binary upload.
+- Added selected engineering evidence inventory, HW-511 troubleshooting notes and reported TEST03 timing summary. 
 - Full original report and presentation will remain offline; no change to repository visibility or license.
 
-Original experiment data and video are pending upload. No formal release has been published.
+- Confirmed all 20 selected figures and the author-uploaded demo_xe_v1.mp4; added README galleries and video link.
+
+Original experiment CSV logs and logging script remain pending. Video playback/content and browser rendering have not been independently checked. No formal release has been published.

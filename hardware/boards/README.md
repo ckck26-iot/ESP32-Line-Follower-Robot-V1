@@ -21,7 +21,9 @@ Both boards were hand-soldered. The photographs document integration and constru
 
 ## 3. Line sensor array / Cụm 5 mắt HW-511
 
-Prepared photo: `line_sensor_array.png` (report Fig. 8, pending upload).
+<p align="center"><img src="line_sensor_array.png" alt="Five HW-511 sensors on hand-soldered perfboard" width="650"></p>
+
+Source: report Figure 8.
 
 ### Logic-level troubleshooting
 

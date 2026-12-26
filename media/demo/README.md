@@ -1,5 +1,13 @@
-# Demo
+# Robot V1 demo / Video thực tế
 
-Final obstacle avoidance and T-junction merging demonstration video. Assets pending upload; large video files may be shared via a release or external video link.
+## Author-uploaded running demonstration
 
-Prepared asset: `final_demo_frames.jpg` (report Fig. 27). Six frames at 6, 8, 10, 14, 16 and 18 s from the reported 19.93 s final mission video. This is a frame montage, not the original video, and is not synchronized to TEST03 CSV. Binary montage and original video remain pending upload.
+[Open demo_xe_v1.mp4](demo_xe_v1.mp4)
+
+The author reports the robot runs stably in this video. File presence is confirmed; playback, duration and exact firmware/track configuration have not been independently verified.
+
+## Final mission frame montage
+
+<p align="center"><img src="final_demo_frames.jpg" alt="Six frames from final mission video in the project report" width="800"></p>
+
+Report Figure 27: six frames extracted from the reported 19.93-second final mission video, not synchronized to TEST03 CSV. The montage is not a substitute for the original video. It has not been verified that demo_xe_v1.mp4 is the same video as the report source.
