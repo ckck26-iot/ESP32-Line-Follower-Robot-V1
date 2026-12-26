@@ -12,8 +12,11 @@ The repository is private during preparation. A checked item means it is present
 - [x] Verify both board image paths exist and are linked in the main README
 - [ ] Visually confirm the board images render in the browser
 - [x] Add project banner to media/diagrams and link it in the main README
-- [ ] Review and upload both original firmware projects (including their actual platformio.ini)
-- [ ] Verify pin mapping from the original source files
+- [x] Review and upload both original firmware projects (including their actual platformio.ini)
+- [x] Add Wi-Fi example headers; exclude actual credentials
+- [ ] Rebuild and test cloned firmware if required
+- [x] Extract matching pin mapping from both original source files
+- [ ] Verify pin mapping against physical wiring
 - [ ] Upload verified wiring diagrams
 - [ ] Upload final user-edited report DOCX and PDF, and final presentation PPTX
 - [ ] Upload and identify original TEST01, TEST02, TEST03 CSV logs

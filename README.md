@@ -88,24 +88,24 @@ flowchart TD
 
 ## Firmware / Phần mềm nhúng
 
-Two configurations are planned for publication in this repository:
+Both original firmware configurations are now available:
 
-- **PD test:** line following without obstacle avoidance or finish-line stopping, for controlled experiments.
-- **Full mission:** line following, obstacle avoidance, T-junction merging and finish-line stopping.
+- **[PD Test — TEST03](firmware/PD_Test/):** closed-loop line following without automatic obstacle avoidance or finish-line stopping.
+- **[Full Mission](firmware/Full_Mission/):** line following, obstacle avoidance, T-junction merging and finish-line stopping.
 
 Development environment: C/C++, Arduino framework and PlatformIO.
 
 ### Build and operation / Biên dịch và vận hành
 
-The following instructions apply after the original PlatformIO projects have been uploaded.
+Each project includes the original C++ source and PlatformIO configuration, plus a safe example Wi-Fi header.
 
 1. Open the appropriate firmware project folder in VS Code with PlatformIO.
-2. Review the pin mapping, board configuration and local Wi-Fi settings before uploading.
+2. Copy `include/secrets.example.h` to `include/secrets.h`, set your local Wi-Fi credentials, review the [GPIO mapping](hardware/PIN_MAPPING.md), and set `TELEPLOT_IP` to your receiving computer's LAN IP.
 3. Build using `pio run` and upload using `pio run -t upload` from the corresponding project directory.
 4. Verify sensors and motor direction with the wheels safely lifted before testing on the track.
 5. Use the PD test configuration for controlled experiments and the full mission configuration for obstacle avoidance and finish-line demonstrations.
 
-Firmware and the actual configuration files are pending upload.
+Source uploaded without algorithm changes. No new build or hardware test was performed during upload. Ring buffer overflow and UDP loss remain possible.
 
 ## Experimental results / Kết quả thực nghiệm
 
@@ -125,7 +125,7 @@ TEST03 uses a nominal control period of 10 ms (100 Hz). Comparisons with 50 Hz a
 
 ## Documentation and media / Tài liệu và minh họa
 
-The original photographs are available in [media/images](media/images/). The technical report, presentation, wiring diagrams, demo video, firmware and experimental CSV logs are pending upload and review.
+The original photographs are available in [media/images](media/images/). Both firmware projects are available. The technical report, presentation, wiring diagrams, demo video and experimental CSV logs are pending upload and review.
 
 ## Repository layout / Cấu trúc dự án
 

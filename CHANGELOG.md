@@ -14,4 +14,6 @@
 
 - Added the AI-assisted project banner and linked it at the top of the main README.
 
-Firmware, reports, original experiment data and video are pending upload. No formal release has been published.
+- Uploaded both original firmware projects, Wi-Fi configuration examples and source-derived GPIO mapping.
+
+Reports, original experiment data and video are pending upload. No formal release has been published.
