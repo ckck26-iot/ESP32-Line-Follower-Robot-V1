@@ -8,8 +8,9 @@ The repository is private during preparation. A checked item means it is present
 - [x] Photo inventory and naming convention
 - [x] Upload original V1 photographs to media/images
 - [x] Display actual robot photographs in the main README
-- [ ] Upload the two original board photographs to hardware/boards
-- [ ] Verify the two board images render in the main README
+- [x] Upload the two original board photographs to hardware/boards
+- [x] Verify both board image paths exist and are linked in the main README
+- [ ] Visually confirm the board images render in the browser
 - [ ] Add project banner to media/diagrams
 - [ ] Review and upload both original firmware projects (including their actual platformio.ini)
 - [ ] Verify pin mapping from the original source files

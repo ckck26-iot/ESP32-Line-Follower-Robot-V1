@@ -44,7 +44,7 @@ Robot V1 sử dụng hai bo đục lỗ được hàn thủ công để tích h�
 
 | Power board / Bo nguồn | ESP32 control board / Bo điều khiển |
 | --- | --- |
-| <img src="hardware/boards/power_board.png" alt="Power board — photo pending upload" width="300"> | <img src="hardware/boards/esp32_control_board.png" alt="ESP32 control board — photo pending upload" width="300"> |
+| <img src="hardware/boards/power_board.png" alt="Power board" width="300"> | <img src="hardware/boards/esp32_control_board.png" alt="ESP32 control board" width="300"> |
 | LM2596 buck module, filter capacitors, switch, indicator LED and screw terminals. | ESP32 DevKit V1, buzzer, passive components and peripheral connectors. |
 
 [Board documentation / Chi tiết hai bo mạch](hardware/boards/README.md) · [BOM](hardware/BOM.md) · [Measurements](hardware/MEASUREMENTS.md)

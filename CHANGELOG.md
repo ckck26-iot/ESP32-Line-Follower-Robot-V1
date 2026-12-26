@@ -10,4 +10,6 @@
 
 - Added hand-soldered board documentation, image slots and preliminary PlatformIO build/operation instructions.
 
-Board photographs, firmware, reports, original experiment data and video are pending upload. No formal release has been published.
+- Confirmed both original board photographs are present and linked in the README.
+
+Firmware, reports, original experiment data and video are pending upload. No formal release has been published.
